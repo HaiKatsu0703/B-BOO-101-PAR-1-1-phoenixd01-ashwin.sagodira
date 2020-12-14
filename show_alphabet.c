@@ -5,8 +5,6 @@
 ** show_alphabet
 */
 
-#include "my.h"
-
 int show_alphabet(void)
 {
     int z = 97;
@@ -17,8 +15,3 @@ int show_alphabet(void)
     }
     return 0;
 }
-/*
-int main()
-{
-show_alphabet();
-}*/

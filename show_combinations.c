@@ -5,8 +5,6 @@
 ** show_combinations
 */
 
-#include "my.h"
-
 int show_combinations(void)
 {
     int cent;

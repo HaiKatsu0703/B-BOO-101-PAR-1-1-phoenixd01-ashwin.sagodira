@@ -5,8 +5,6 @@
 ** show_string
 */
 
-#include "my.h"
-
 int show_string(char const *str)
 {
     for (int i = 0; i < my_strlen(str); i++) {

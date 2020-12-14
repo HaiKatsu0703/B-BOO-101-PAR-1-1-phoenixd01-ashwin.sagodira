@@ -5,8 +5,6 @@
 ** show_number
 */
 
-#include "my.h"
-
 int show_number(int nb)
 {
     my_put_nbr(nb);
