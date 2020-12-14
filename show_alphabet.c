@@ -15,6 +15,7 @@ int show_alphabet(void)
         my_putchar(z);
         z++;
     }
+    return 0;
 }
 /*
 int main()
