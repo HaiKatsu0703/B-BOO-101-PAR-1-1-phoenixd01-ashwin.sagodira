@@ -5,9 +5,6 @@
 ** show_number
 */
 
-#include "my.h"
-#include <stdlib.h>
-
 int to_number(char const *str)
 {
     int j = 0;
@@ -29,9 +26,4 @@ int to_number(char const *str)
     else
         my_putchar('0');
     my_putchar('\n');
-}
-
-int main()
-{
-    to_number("+---+--++---+---+---+-42");
 }
