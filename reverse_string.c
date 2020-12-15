@@ -11,7 +11,7 @@
 
 void my_putchar(char c);
 
-int my_strlen(char const *str)
+int my_strlen_rev(char const *str)
 {
     int z = 0;
 
@@ -22,7 +22,7 @@ int my_strlen(char const *str)
 
 char *reverse_string(char *str)
 {
-    int len = my_strlen(str);
+    int len = my_strlen_rev(str);
     char *tmp = malloc(sizeof(char) * len);
 
     for (int i = len; i >= 0; i--) {

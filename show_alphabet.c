@@ -12,7 +12,7 @@ int show_alphabet(void)
     int z = 97;
 
     for (int i = 0; i < 26; i++) {
-        putchar(z);
+        my_putchar(z);
         z++;
     }
     return 0;
