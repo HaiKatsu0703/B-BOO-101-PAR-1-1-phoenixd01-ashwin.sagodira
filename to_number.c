@@ -5,6 +5,8 @@
 ** show_number
 */
 
+void my_putchar(char c);
+
 int to_number(char const *str)
 {
     int j = 0;

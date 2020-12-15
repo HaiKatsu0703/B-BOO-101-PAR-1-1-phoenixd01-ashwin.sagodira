@@ -5,6 +5,8 @@
 ** show_number
 */
 
+void my_putchar(char c);
+
 int my_put_nbr(int nb)
 {
     int z = (nb % 10);

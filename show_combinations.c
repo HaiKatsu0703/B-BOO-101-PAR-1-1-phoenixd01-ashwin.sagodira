@@ -5,6 +5,8 @@
 ** show_combinations
 */
 
+void my_putchar(char c);
+
 int show_combinations(void)
 {
     int cent;
