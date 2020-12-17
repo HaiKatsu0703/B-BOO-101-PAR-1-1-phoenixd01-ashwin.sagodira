@@ -22,13 +22,17 @@ int my_strlen_rev(char const *str)
 
 char *reverse_string(char *str)
 {
+    char a;
+    int i = 0;
     int len = my_strlen_rev(str);
-    char *tmp = malloc(sizeof(char) * len);
-
-    for (int i = len; i >= 0; i--) {
-        tmp[i] = str[i];
-        my_putchar(tmp[i]);
+    len--;
+    while (i < len)
+    {
+        a = str[i];
+        str[i] = str[len];
+        str[len] = a;
+        i++;
+        len--;
     }
-    my_putchar('\n');
-    return tmp;
+    return str;
 }

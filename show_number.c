@@ -4,9 +4,6 @@
 ** File description:
 ** show_number
 */
-
-void my_putchar(char c);
-
 int my_put_nbr(int nb)
 {
     int z = (nb % 10);
@@ -26,7 +23,7 @@ int my_put_nbr(int nb)
         my_putchar('-');
         my_put_nbr(nb * (-1));
     }
-    return 0;
+    return nb;
 }
 
 int show_number(int nb)
