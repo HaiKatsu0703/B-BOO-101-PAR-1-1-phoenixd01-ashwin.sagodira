@@ -4,16 +4,40 @@
 ** File description:
 ** show_number
 */
-int my_put_nbr(int nb)
+
+#include <unistd.h>
+
+void static my_putchar(char c)
+{
+    write(1, &c, 1);
+}
+
+int  my_putstr(char const *str)
+{
+    int i = 0;
+
+    while (str[i] != '\0')
+    {
+        my_putchar(str[i]);
+        i++;
+    }
+}
+
+int show_number(int nb)
 {
     int z = (nb % 10);
     char a = '0';
+
+    if (nb == -2147483648) {
+        my_putstr("-2147483648");
+        return 0;
+    }
 
     if (nb >= 0)
     {
         if (nb >= 10)
         {
-            my_put_nbr(nb / 10);
+            show_number(nb / 10);
             my_putchar(z + a);
         }
         else
@@ -21,12 +45,7 @@ int my_put_nbr(int nb)
     }
     if (nb < 0) {
         my_putchar('-');
-        my_put_nbr(nb * (-1));
+        show_number(nb * (-1));
     }
     return nb;
-}
-
-int show_number(int nb)
-{
-    my_put_nbr(nb);
 }
